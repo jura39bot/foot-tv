@@ -51,7 +51,7 @@
       card.innerHTML = `
         <div class="when">
           <div class="time">${esc(m.time)}</div>
-          <div class="comp">${esc(m.competition || 'Match')}</div>
+          <div class="comp">${esc(m.competition || 'FOOT')}</div>
         </div>
         <div>
           <div class="teams">${esc(m.match)}</div>
