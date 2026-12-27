@@ -177,7 +177,7 @@
         <div class="chans">
           <span class="lbl">En France</span>
           ${(m.channels_fr || []).map((c) => `<span class="chip fr">${esc(c)}</span>`).join('') || '<span class="chip">à confirmer</span>'}
-          <span class="lbl">À l'étranger (habituel)</span>
+          <span class="lbl">${m.source_intl === 'indicatif' ? 'À l\'étranger (habituel — à vérifier)' : 'À l\'étranger (LiveOnSat)'}</span>
           ${(m.channels_intl || []).map((c) => `<span class="chip intl">${esc(c)}</span>`).join('')}
         </div>
       </div>`;
