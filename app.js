@@ -21,7 +21,7 @@
     data.days.forEach((d, i) => {
       const b = document.createElement('button');
       b.className = 'day' + (i === current ? ' on' : '');
-      b.innerHTML = `<strong>${esc(dayLabel(d))}</strong> . ${d.matches.length}`;
+      b.innerHTML = `<strong>${esc(dayLabel(d))}</strong> · ${d.matches.length}`;
       b.onclick = () => { current = i; renderDays(); renderList(); };
       nav.appendChild(b);
     });
